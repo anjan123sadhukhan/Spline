@@ -1,2 +1,3 @@
 # Spline
-Implemented piecewise polynomial regression methods in R, comparing splines, additive and tensor-product models through Monte Carlo simulations and stress tests, focusing on bias-variance trade-offs, IMSE, numerical stability, extrapolation and robustness.
+Implemented and compared piecewise polynomial regression methods in R, including truncated-power, B-spline, natural cubic, smoothing spline, additive and tensor-product models. Validated implementations against standard R packages and conducted Monte Carlo simulations and stress tests to evaluate bias, variance, IMSE, numerical stability, extrapolation and robustness. Key findings highlight the superior numerical stability of B-splines, better extrapolation of natural splines, the impact of autocorrelated errors on GCV, the benefits of robust regression, and the importance of penalisation in tensor-product models.
+
